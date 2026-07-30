@@ -1,0 +1,248 @@
+[
+  {
+    "word": "ability",
+    "translations": [
+      {
+        "translation": "能力；才能",
+        "type": "n"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "learning ability",
+        "translation": "学习能力"
+      }
+    ]
+  },
+  {
+    "word": "apple",
+    "translations": [
+      {
+        "translation": "苹果",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "book",
+    "translations": [
+      {
+        "translation": "书；书籍",
+        "type": "n"
+      },
+      {
+        "translation": "预订",
+        "type": "v"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "book a room",
+        "translation": "预订房间"
+      }
+    ]
+  },
+  {
+    "word": "bright",
+    "translations": [
+      {
+        "translation": "明亮的；聪明的",
+        "type": "adj"
+      }
+    ]
+  },
+  {
+    "word": "change",
+    "translations": [
+      {
+        "translation": "改变；变化",
+        "type": "v"
+      },
+      {
+        "translation": "变化；零钱",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "decide",
+    "translations": [
+      {
+        "translation": "决定",
+        "type": "v"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "decide to do",
+        "translation": "决定做某事"
+      }
+    ]
+  },
+  {
+    "word": "education",
+    "translations": [
+      {
+        "translation": "教育",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "family",
+    "translations": [
+      {
+        "translation": "家庭；家人",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "grow",
+    "translations": [
+      {
+        "translation": "成长；生长",
+        "type": "v"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "grow up",
+        "translation": "长大"
+      }
+    ]
+  },
+  {
+    "word": "health",
+    "translations": [
+      {
+        "translation": "健康",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "improve",
+    "translations": [
+      {
+        "translation": "改进；提高",
+        "type": "v"
+      }
+    ]
+  },
+  {
+    "word": "journey",
+    "translations": [
+      {
+        "translation": "旅行；旅程",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "knowledge",
+    "translations": [
+      {
+        "translation": "知识；学问",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "language",
+    "translations": [
+      {
+        "translation": "语言",
+        "type": "n"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "foreign language",
+        "translation": "外语"
+      }
+    ]
+  },
+  {
+    "word": "memory",
+    "translations": [
+      {
+        "translation": "记忆；记忆力",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "practice",
+    "translations": [
+      {
+        "translation": "练习；实践",
+        "type": "n"
+      },
+      {
+        "translation": "练习；实践",
+        "type": "v"
+      }
+    ]
+  },
+  {
+    "word": "question",
+    "translations": [
+      {
+        "translation": "问题",
+        "type": "n"
+      },
+      {
+        "translation": "询问；质疑",
+        "type": "v"
+      }
+    ]
+  },
+  {
+    "word": "review",
+    "translations": [
+      {
+        "translation": "复习；回顾",
+        "type": "v"
+      },
+      {
+        "translation": "复习；评论",
+        "type": "n"
+      }
+    ]
+  },
+  {
+    "word": "study",
+    "translations": [
+      {
+        "translation": "学习；研究",
+        "type": "v"
+      },
+      {
+        "translation": "学习；研究",
+        "type": "n"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "study English",
+        "translation": "学习英语"
+      }
+    ]
+  },
+  {
+    "word": "vocabulary",
+    "translations": [
+      {
+        "translation": "词汇；词汇量",
+        "type": "n"
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "English vocabulary",
+        "translation": "英语词汇"
+      }
+    ]
+  }
+]
